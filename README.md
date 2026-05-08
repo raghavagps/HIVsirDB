@@ -10,7 +10,7 @@ Welcome to the official documentation for **HIVsirDB**, a manually curated datab
 
 Tyagi, A., Ahmed, F., Thakur, N., Sharma, A., Raghava, G. P. S., & Kumar, M. (2011). 
 **HIVsirDB: A Database of HIV Inhibiting siRNAs.** *PLOS ONE*, 6(11), e25945. 
-[10.1371/journal.pone.0025917](10.1371/journal.pone.0025917)
+[https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0025917](10.1371/journal.pone.0025917)
 
 ---
 
