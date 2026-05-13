@@ -2,7 +2,7 @@
 
 Welcome to the official documentation for **HIVsirDB**, a manually curated database of short interfering RNAs (siRNAs) and short hairpin RNAs (shRNAs) responsible for silencing HIV genes. RNA interference (RNAi) is a potent candidate for the future treatment of HIV, and this database provides a comprehensive platform for researchers exploring sequence-specific inhibition of the virus.
 
-**Web Server:** [http://crdd.osdd.net/raghava/hivsirdb/](http://crdd.osdd.net/raghava/hivsirdb/)
+**Web Server:** [http://crdd.osdd.net/raghava/hivsirdb/](http://crdd.osdd.net/raghava/hivsirdb/)(https://webs.iiitd.edu.in/raghava/hivsirdb)
 
 ---
 
